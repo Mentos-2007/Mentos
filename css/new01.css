@@ -1,0 +1,103 @@
+    /* This is how to pull font from your project to code*/
+    @font-face {
+        font-family:"C1";
+        src: url(../Assests/Fonts/Federant-Regular.ttf) format('truetype');
+    }
+
+    @font-face {
+        font-family: "C2";
+        src: url(../Assests/Fonts/NataSans-VariableFont_wght.ttf) format('truetype');
+    }
+
+.custom_title {
+    font-family: "C2"
+}
+
+
+.magic_box {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
+
+.magic_box:hover {
+    background-color: green;
+    transition: 1s;
+    cursor: pointer;
+}
+
+.cardImg{
+    width: 600px;
+    height: 500px;
+}
+
+.cardTitle{
+    background-color:black;
+    color:white;
+    font-size: 40px;
+}
+
+.card{
+    width: 300px;
+}
+
+
+.mainPara{
+    background-color: black;
+    color: yellow;
+    font-size: medium;
+    font-style: italic;
+    font-weight: bold;
+
+}
+
+.subPara{
+    color:blue;
+    line-height: 10px;
+    background-color: yellow;
+}
+
+
+.mainDiv {
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+    margin-top: 10px;
+    position: relative;
+    bottom: 10px;
+    top: 20px;
+    right: 20px;
+
+}
+
+.childDiv{
+    margin-left: 10px;
+    background-color: blue;
+    position: absolute;
+    top: 90px;
+    z-index: -1;
+    width: 50px;
+    height:50px;
+}
+
+.body{
+    background-color: pink;
+}
+
+.flex_container{
+    display : flex;
+    background-color: black;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items:center;
+    height: 500px;
+}
+
+.flex-item{
+    width: 100px;
+    height: 120px;
+    margin: 20px;
+    background-color: red;
+    font-size: 40px;
+}
